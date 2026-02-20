@@ -1,4 +1,4 @@
-// Initialize EmailJS (Replace 'YOUR_PUBLIC_KEY' with yours)
+// Initialize EmailJS
 (function() {
     emailjs.init("6m98zLXx4m_2fBw4s");
 })();
@@ -57,4 +57,5 @@ function erase() {
 document.addEventListener('DOMContentLoaded', type);
 
 window.addEventListener('scroll', reveal);
+
 window.addEventListener('load', reveal);
