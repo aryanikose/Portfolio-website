@@ -1,0 +1,126 @@
+:root {
+    --bg-main: #0a0a0a;
+    --bg-card: #141414;
+    --accent: #00e5ff; /* Cyan Neon */
+    --text-sec: #888;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--bg-main);
+}
+
+.text-accent { color: var(--accent); }
+.btn-accent { background: var(--accent); color: black; font-weight: bold; border-radius: 0; }
+.btn-accent:hover { background: #00b8cc; }
+
+/* Navigation */
+.navbar {
+    background: rgba(10, 10, 10, 0.8) !important;
+    backdrop-filter: blur(10px);
+    padding: 20px 0;
+}
+
+/* Hero Section */
+.text-outline {
+    color: transparent;
+    -webkit-text-stroke: 1px white;
+}
+
+/* About Section Specifics */
+.about-img-wrapper {
+    position: relative;
+    padding: 10px;
+}
+
+/* Creating a "Corner Frame" effect behind the image */
+.about-img-wrapper::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50px;
+    height: 50px;
+    border-top: 3px solid var(--accent);
+    border-left: 3px solid var(--accent);
+}
+
+.border-accent-soft {
+    border: 1px solid #333;
+    transition: border-color 0.3s ease;
+}
+
+.border-accent-soft:hover {
+    border-color: var(--accent);
+}
+
+/* Style for the mini-info boxes */
+.bg-dark-card {
+    background-color: var(--bg-card);
+}
+
+/* Skill & Project Cards */
+.skill-card, .project-card {
+    background: var(--bg-card);
+    border: 1px solid #222;
+    transition: all 0.4s ease;
+}
+
+.project-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-5px);
+}
+
+.progress { background: #222; height: 5px; border-radius: 0; }
+.progress-bar { background: var(--accent); }
+
+/* Form Design */
+.custom-input {
+    background: #111;
+    border: 1px solid #222;
+    color: white;
+    padding: 15px;
+    border-radius: 0;
+}
+.custom-input:focus {
+    background: #111;
+    border-color: var(--accent);
+    box-shadow: none;
+    color: white;
+}
+
+/* Reveal Effect on Scroll */
+.section-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 0.8s all ease;
+}
+.section-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.cursor {
+    animation: blink 0.7s infinite;
+    color: var(--accent);
+}
+
+
+#typewriter {
+    white-space: nowrap; /* Prevents text from wrapping to a new line */
+    display: inline-block; /* Helps with layout stability */
+}
+
+@media (max-width: 768px) {
+    .display-1 {
+        font-size: 2.5rem; /* Adjusts size for mobile */
+    }
+}
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
