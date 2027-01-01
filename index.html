@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Arya Nikose — Computer Science graduate &amp; MERN Full Stack Developer portfolio showcasing web applications, technical skills, education, and contact information.">
+    <title>Arya Nikose | Full Stack Developer Portfolio</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Primary Navigation">
+            <a class="logo" href="#home">ARYA<span>.DEV</span></a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#resume" class="nav-link">Resume</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero container" id="home">
+            <div class="hero-content">
+                <span class="status-badge">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    Open to Entry-Level &amp; Internship Roles
+                </span>
+
+                <h1>Hi, I'm <span class="accent-text">Arya Nikose</span></h1>
+                <p class="hero-role">
+                    <span id="typewriter-text">Full Stack Developer</span><span class="typewriter-cursor" aria-hidden="true">|</span>
+                </p>
+                <p class="hero-description">
+                    Computer Science graduate with hands-on MERN full-stack development experience, building
+                    decoupled React and Node/Express applications with role-based access control, RESTful APIs,
+                    and auditable data workflows.
+                </p>
+
+                <div class="hero-buttons">
+                    <a class="btn btn-primary" href="#projects">View My Work</a>
+                    <a class="btn btn-secondary" href="#resume">View Resume</a>
+                </div>
+
+                <div class="hero-socials" aria-label="Social Links">
+                    <a href="https://github.com/aryanikose" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+                        GitHub
+                    </a>
+                    <span aria-hidden="true">&bull;</span>
+                    <a href="https://www.linkedin.com/in/aryanikose" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+                        LinkedIn
+                    </a>
+                    <span aria-hidden="true">&bull;</span>
+                    <a href="mailto:aryanikose7@gmail.com">aryanikose7@gmail.com</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="image-frame">
+                    <img src="./assets/images/profile-img.jpeg" alt="Portrait of Arya, Full Stack Developer">
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Skills Section -->
+        <section class="section container reveal" id="about">
+            <div class="section-header">
+                <p class="section-tag">About Me</p>
+                <h2>Background &amp; Tech Stack</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I'm a Computer Science graduate with hands-on MERN full-stack development experience and
+                        practical exposure to debugging, system analysis, and application-level troubleshooting.
+                    </p>
+                    <p>
+                        I have experience building decoupled React and Node/Express applications with role-based
+                        access control, RESTful APIs, and auditable data workflows, and I'm seeking an entry-level
+                        role in a technology-driven environment with opportunities to grow across engineering and systems.
+                    </p>
+                </div>
+
+                <div class="skills-wrapper">
+                    <div class="skill-group">
+                        <h3>Languages &amp; Full-Stack</h3>
+                        <div class="skill-pills">
+                            <span class="pill">JavaScript (ES6+)</span>
+                            <span class="pill">Python</span>
+                            <span class="pill">SQL</span>
+                            <span class="pill">C++</span>
+                            <span class="pill">HTML5</span>
+                            <span class="pill">CSS3</span>
+                            <span class="pill">React 18</span>
+                            <span class="pill">Vite</span>
+                            <span class="pill">React Router 6</span>
+                            <span class="pill">Context API</span>
+                            <span class="pill">Node.js</span>
+                            <span class="pill">Express.js</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>Databases &amp; Auth</h3>
+                        <div class="skill-pills">
+                            <span class="pill">MongoDB</span>
+                            <span class="pill">Mongoose</span>
+                            <span class="pill">MySQL</span>
+                            <span class="pill">PostgreSQL</span>
+                            <span class="pill">JWT Authentication</span>
+                            <span class="pill">Role-Based Middleware</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>Tools &amp; CS Fundamentals</h3>
+                        <div class="skill-pills">
+                            <span class="pill">Git &amp; GitHub</span>
+                            <span class="pill">Postman</span>
+                            <span class="pill">REST APIs</span>
+                            <span class="pill">API Testing</span>
+                            <span class="pill">Debugging</span>
+                            <span class="pill">Data Structures</span>
+                            <span class="pill">Operating Systems</span>
+                            <span class="pill">Computer Networks</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section container reveal" id="projects">
+            <div class="section-header projects-header">
+                <div>
+                    <p class="section-tag">Portfolio</p>
+                    <h2>Featured Projects</h2>
+                </div>
+
+                <div class="filter-buttons" role="tablist" aria-label="Filter projects by category">
+                    <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+                    <button class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Full Stack</button>
+                    <button class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+                </div>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card" data-category="fullstack">
+                    <div class="project-top">
+                        <span class="project-category">Full Stack</span>
+                        <div class="project-links">
+                            <a href="https://github.com/aryanikose/StockMate" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        </div>
+                    </div>
+                    <h3>StockMate — Inventory &amp; Supplier Management</h3>
+                    <p>
+                        Decoupled MERN platform for food businesses with React 18 (Vite, React Router 6, Context API),
+                        Express/MongoDB modular backend, JWT auth, role-based middleware, wholesale supplier discovery,
+                        purchase orders, and immutable stock audit logging.
+                    </p>
+                    <div class="project-tech">
+                        <span>React 18</span>
+                        <span>Vite</span>
+                        <span>Node.js</span>
+                        <span>Express</span>
+                        <span>MongoDB</span>
+                        <span>JWT</span>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="frontend">
+                    <div class="project-top">
+                        <span class="project-category">Frontend</span>
+                        <div class="project-links">
+                            <a href="https://github.com/aryanikose/mini-projects/tree/main/browser-extensions-manager" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            <a href="https://browser-extensions-manager-ui-brown.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                        </div>
+                    </div>
+                    <h3>Browser Extensions Manager UI</h3>
+                    <p>
+                        Interactive browser extension management interface with active/inactive filtering,
+                        toggle controls, and responsive card layout deployed on Vercel.
+                    </p>
+                    <div class="project-tech">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>Vercel</span>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="frontend">
+                    <div class="project-top">
+                        <span class="project-category">Frontend</span>
+                        <div class="project-links">
+                            <a href="https://github.com/aryanikose/ReactJS-mini-store" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        </div>
+                    </div>
+                    <h3>ReactJS Mini Store</h3>
+                    <p>
+                        Modular React e-commerce storefront built with Vite, showcasing component-driven UI,
+                        product browsing, and interactive state management.
+                    </p>
+                    <div class="project-tech">
+                        <span>React</span>
+                        <span>Vite</span>
+                        <span>JavaScript</span>
+                        <span>CSS</span>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="frontend">
+                    <div class="project-top">
+                        <span class="project-category">Frontend</span>
+                        <div class="project-links">
+                            <a href="https://github.com/aryanikose/ecommerce-category-filter" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        </div>
+                    </div>
+                    <h3>E-Commerce Category Filter</h3>
+                    <p>
+                        React-based e-commerce product listing page featuring dynamic category filtering,
+                        responsive design, and modular architecture using React Class Components and Bootstrap.
+                    </p>
+                    <div class="project-tech">
+                        <span>React</span>
+                        <span>Bootstrap</span>
+                        <span>JavaScript</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section class="section container reveal" id="resume">
+            <div class="section-header resume-header">
+                <div>
+                    <p class="section-tag">Qualifications</p>
+                    <h2>Resume &amp; Education</h2>
+                </div>
+                <button class="btn btn-secondary" id="print-resume-btn" type="button">
+                    Download / Print PDF
+                </button>
+            </div>
+
+            <div class="resume-grid">
+                <div class="resume-column">
+                    <h3 class="resume-column-title">Education</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="timeline-date">Nagpur, Maharashtra</span>
+                            <h4>Bachelor of Science (Computer Science)</h4>
+                            <p class="timeline-org">Rashtrasant Tukadoji Maharaj Nagpur University</p>
+                            <p class="timeline-desc">
+                                Relevant coursework: Data Structures, Operating Systems, Computer Networks,
+                                and Python Programming.
+                            </p>
+                        </div>
+
+                        <div class="timeline-item">
+                            <span class="timeline-date">Pune, Maharashtra</span>
+                            <h4>MERN Full-Stack Course</h4>
+                            <p class="timeline-org">Speedup Infotech, Pune</p>
+                            <p class="timeline-desc">
+                                Hands-on training in MongoDB, Express.js, React, and Node.js full-stack application development.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resume-column">
+                    <h3 class="resume-column-title">Certifications</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="timeline-date">Certification</span>
+                            <h4>CS50's Introduction to Computer Science</h4>
+                            <p class="timeline-org">Harvard (edX)</p>
+                            <p class="timeline-desc">
+                                Foundational computer science concepts covering algorithms, memory, data structures,
+                                SQL, and web development.
+                            </p>
+                        </div>
+
+                        <div class="timeline-item">
+                            <span class="timeline-date">Certification</span>
+                            <h4>The Complete Full-Stack Web Development Bootcamp</h4>
+                            <p class="timeline-org">Udemy</p>
+                            <p class="timeline-desc">
+                                End-to-end web development with HTML5, CSS3, JavaScript (ES6+), Node.js,
+                                Express.js, PostgreSQL, and React.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section container reveal" id="contact">
+            <div class="section-header">
+                <p class="section-tag">Get In Touch</p>
+                <h2>Contact Me</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p class="contact-intro">
+                        I'm currently looking for fresher Full Stack or Frontend Developer opportunities.
+                        Whether you have a role, a project idea, or just want to connect, feel free to reach out!
+                    </p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-label">Email</span>
+                            <div class="email-row">
+                                <a href="mailto:aryanikose7@gmail.com" id="contact-email">aryanikose7@gmail.com</a>
+                                <button class="copy-btn" id="copy-email-btn" type="button" aria-label="Copy email address">
+                                    Copy
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <span class="contact-label">Phone</span>
+                            <a href="tel:+919146533910">+91-9146533910</a>
+                        </div>
+
+                        <div class="contact-item">
+                            <span class="contact-label">Location</span>
+                            <span>Nagpur, Maharashtra (Open to Remote / Relocation)</span>
+                        </div>
+
+                        <div class="contact-item">
+                            <span class="contact-label">Profiles</span>
+                            <div class="contact-socials">
+                                <a href="https://github.com/aryanikose" target="_blank" rel="noopener noreferrer">GitHub</a>
+                                <a href="https://www.linkedin.com/in/aryanikose" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="e.g. Priya Sharma" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="e.g. priya@company.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Hi Arya, we'd love to chat about..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="year">2027</span> Arya Nikose. Built with HTML, CSS &amp; JavaScript.</p>
+            <a href="#home" class="back-to-top">Back to Top &uarr;</a>
+        </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+</body>
+</html>
